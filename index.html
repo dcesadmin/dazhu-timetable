@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>桃園市立大竹國民小學課表查詢系統</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div><h1 id="schoolName">桃園市立大竹國民小學</h1><p id="subtitle">班級與教師課表查詢系統</p></div><button id="printBtn" class="ghost" hidden>列印</button></header>
+<main>
+<section id="login" class="card login-card">
+<h2>課表查詢</h2>
+<label>學期<select id="semester"></select></label>
+<div class="login-grid"><label>帳號<input id="username" autocomplete="username"></label><label>密碼<input id="password" type="password" autocomplete="current-password"></label></div>
+<div class="actions"><button id="loginBtn">登入查詢</button><button id="guestBtn" class="secondary">訪客登入</button></div><p id="loginMsg" class="msg"></p>
+</section>
+<section id="app" hidden>
+<div class="toolbar card"><div class="tabs"><button class="tab active" data-mode="class">班級查詢</button><button class="tab" data-mode="teacher">教師查詢</button></div><button id="logoutBtn" class="ghost">登出</button></div>
+<div class="card search-panel">
+<div id="classSearch" class="search-row"><label>年級<select id="grade"></select></label><label>班級<select id="classId"></select></label><button id="classBtn">查詢</button></div>
+<div id="teacherSearch" class="search-row" hidden><label>科目<select id="subject"></select></label><label>教師<select id="teacher"></select></label><button id="teacherBtn">查詢</button></div>
+</div>
+<section id="result" class="card result-card"><div class="empty">請選擇班級或教師進行查詢。</div></section>
+</section>
+</main>
+<footer>資料來源：114學年度第一學期課表</footer>
+<script src="config.js"></script><script src="app.js"></script>
+</body></html>
